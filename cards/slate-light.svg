@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="419" height="209" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="24" width="28" height="3" fill="#1e3a8a"/>
+<text x="24" y="60" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#0d1117">Slate</text>
+<text x="24" y="92" font-size="13.5" fill="#57606a">Placement-prep copilot.</text><text x="24" y="112" font-size="13.5" fill="#57606a">Tailored drafts that never</text><text x="24" y="132" font-size="13.5" fill="#57606a">invent a claim about you.</text>
+<rect x="236" y="34" width="160" height="110" rx="6" fill="none" stroke="#d0d7de"/><text x="248" y="60" font-size="11.5" fill="#0d1117">Built REST API in <tspan text-decoration="underline" fill="#1e3a8a">FastAPI</tspan></text><text x="248" y="78" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#1e3a8a">✓ from resume, line 12</text><text x="248" y="106" font-size="11.5" fill="#0d1117">Led a team of <tspan text-decoration="underline" fill="#9a6700">12</tspan></text><text x="248" y="124" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#9a6700">✕ no source: removed</text><text x="24" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1e3a8a">Python, TypeScript</text>
+</svg>

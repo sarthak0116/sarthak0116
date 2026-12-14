@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="419" height="209" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<rect x="24" y="24" width="28" height="3" fill="#1e3a8a"/>
+<text x="24" y="60" font-size="24" font-weight="800" letter-spacing="-0.4" fill="#0d1117">Meld</text>
+<text x="24" y="92" font-size="13.5" fill="#57606a">Real-time game</text><text x="24" y="112" font-size="13.5" fill="#57606a">matchmaking platform.</text>
+<rect x="262" y="44" width="52" height="40" rx="6" fill="#1e3a8a1f" stroke="#1e3a8a" stroke-dasharray="0"/><circle cx="288" cy="64" r="7" fill="#1e3a8a"/><rect x="326" y="44" width="52" height="40" rx="6" fill="#1e3a8a1f" stroke="#1e3a8a" stroke-dasharray="0"/><circle cx="352" cy="64" r="7" fill="#1e3a8a"/><rect x="262" y="96" width="52" height="40" rx="6" fill="#1e3a8a1f" stroke="#1e3a8a" stroke-dasharray="0"/><circle cx="288" cy="116" r="7" fill="#1e3a8a"/><rect x="326" y="96" width="52" height="40" rx="6" fill="none" stroke="#d0d7de" stroke-dasharray="4 3"/><text x="320" y="172" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#57606a">3 of 4 ready</text><text x="24" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#1e3a8a">React, Socket.IO</text>
+</svg>
