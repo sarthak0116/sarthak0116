@@ -4,7 +4,7 @@
   <img src="header-light.gif" alt="Sarthak Singh - low-level systems and web apps" width="100%">
 </picture>
 
-I write C and assembly to learn how things work underneath, and build web apps on top. I also contribute to open source.
+I write C and assembly to learn how things work underneath, and build web apps.
 
 <a href="https://github.com/sarthak0116/ZYPR"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/zypr-dark.svg"><img src="cards/zypr-light.svg" width="49%" alt="ZYPR: ZIP extractor in C with its own DEFLATE decoder"></picture></a> <a href="https://github.com/sarthak0116/ARM64-MNIST-Recognizer"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/mnist-dark.svg"><img src="cards/mnist-light.svg" width="49%" alt="ARM64 MNIST: digit recognizer whose forward pass runs in ARM64 assembly"></picture></a>
 <a href="https://github.com/sarthak0116/slate"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/slate-dark.svg"><img src="cards/slate-light.svg" width="49%" alt="Slate: placement-prep copilot"></picture></a> <a href="https://github.com/sarthak0116/Meld"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/meld-dark.svg"><img src="cards/meld-light.svg" width="49%" alt="Meld: real-time game matchmaking"></picture></a>
