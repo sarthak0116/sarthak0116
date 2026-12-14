@@ -11,6 +11,6 @@ I write C and assembly to learn how things work underneath, and build web apps.
 
 <a href="https://github.com/search?q=author%3Asarthak0116+is%3Apr+-user%3Asarthak0116&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/oss-dark.svg"><img src="cards/oss-light.svg" width="98.4%" alt="Open source: 4 merged PRs in Music Blocks, 1 in Kolibri, 1 MariaDB PR in review"></picture></a>
 
-<img align="right" src="koi/koi.gif" width="120" alt="A koi that grows with my GitHub activity" />
+<img align="right" src="koi/koi.gif" width="260" alt="A koi that grows with my GitHub activity" />
 
 [LinkedIn](https://www.linkedin.com/in/sarthak-singh-6a1b92362) · [All pull requests](https://github.com/search?q=author%3Asarthak0116+is%3Apr+-user%3Asarthak0116&type=pullrequests)
